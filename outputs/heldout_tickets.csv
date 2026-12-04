@@ -1,0 +1,43 @@
+ticket_id,msisdn,created_at,channel,ticket_text,category
+HOLD001,8073917251,2026-06-30 03:40:00,Email,The Glo Yakata offer was cancelled but my N1500 has not been refunded.,REFUNDS
+HOLD002,8116561014,2026-06-30 00:13:00,Social Media,"REFUND MY N5000 NOW, this is the third time I am writing about this.",REFUNDS
+HOLD003,7057874296,2026-06-17 01:55:00,Retail Shop,"My SIM got blocked after I lost my phone, I did replacement in Ibadan but the new one is not connecting.",SIM_ACTIVATION
+HOLD004,7055560932,2026-07-07 04:25:00,Social Media,"Every morning una dey remove small small money from my line 08076423536, wetin be that?",PAYMENT_BILLING
+HOLD005,8079691085,2026-06-20 04:41:00,Call Center,I want to know the difference between N1000 airtime top-up and the normal plan.,GENERAL
+HOLD006,8074057202,2026-06-08 03:22:00,Call Center,How do I check my data balance?,GENERAL
+HOLD007,8117155188,2026-06-28 04:06:00,Email,I subscribed to the 6GB weekly bundle but it charged me N2000 twice.,PAYMENT_BILLING
+HOLD008,8150862118,2026-07-03 05:48:00,Social Media,"Recharged N5000 through my bank app, money left my account but no airtime on 08074546156.",PAYMENT_BILLING
+HOLD009,9057621202,2026-07-04 02:02:00,Social Media,Please I have a complaint about my account.,GENERAL
+HOLD010,8118333945,2026-06-08 06:15:00,Email,"How do I link my NIN to this line, is there a code for it?",GENERAL
+HOLD011,7054332003,2026-06-22 07:31:00,Retail Shop,The agent for Lekki do the swap but my number never port enter the new SIM.,SIM_ACTIVATION
+HOLD012,9054517123,2026-06-10 02:06:00,Social Media,"I have full bars but no internet, this started after the N1000 airtime top-up subscription.",NETWORK
+HOLD013,9054887719,2026-07-06 02:13:00,USSD,"Welcome SMS never came after I inserted the new SIM, is my line 08074013990 activated?",SIM_ACTIVATION
+HOLD014,8115574313,2026-07-03 07:51:00,Call Center,"Customer care promised a reversal of N2000 on 07057756185 last Friday, nothing yet.",REFUNDS
+HOLD015,8053911718,2026-06-13 06:52:00,Retail Shop,"SIM not showing Glo network since I inserted it, tried restarting, still nothing.",SIM_ACTIVATION
+HOLD016,7051586923,2026-06-10 06:09:00,Email,"PLEASE ACTIVATE MY SIM, I have registered it TWICE already and nothing.",SIM_ACTIVATION
+HOLD017,9052996065,2026-06-15 05:57:00,Retail Shop,Please I have a complaint about my account.,GENERAL
+HOLD018,8055305152,2026-07-03 08:42:00,Retail Shop,"My phone shows E instead of 4G in Ajah, browsing is impossible.",NETWORK
+HOLD019,9052099934,2026-06-22 02:04:00,Social Media,"Debited N1000 twice for one subscription, kindly return one.",REFUNDS
+HOLD020,8077279855,2026-07-02 04:13:00,Call Center,"Good afternoon, how can I stop these promo messages you send me every day?",GENERAL
+HOLD021,8054499727,2026-06-20 01:38:00,USSD,"I have full bars but no internet, this started after the Special Data bundle subscription.",NETWORK
+HOLD022,7054670656,2026-06-14 06:07:00,Retail Shop,"Abeg I bought this SIM for Ikeja since last week, e never activate till now.",SIM_ACTIVATION
+HOLD023,7057474074,2026-06-16 00:50:00,Call Center,"Network has been down in Yaba for hours, nobody can call me.",NETWORK
+HOLD024,8057445187,2026-07-07 03:48:00,USSD,"Send back my N5000, the data bundle never entered my line 08074937597.",REFUNDS
+HOLD025,7059466711,2026-06-25 00:13:00,USSD,"It has been two weeks since I reported the failed recharge, where is my N1500 refund?",REFUNDS
+HOLD026,8050067626,2026-06-22 02:38:00,Social Media,The failed transaction of N1500 should be reversed to my main balance please.,REFUNDS
+HOLD027,8158662961,2026-06-13 04:09:00,Email,"Wrong deduction on my line 08111142626, N1500 was removed for nothing.",PAYMENT_BILLING
+HOLD028,8152836440,2026-06-20 06:20:00,Retail Shop,"Wrong deduction on my line 08077056856, N1000 was removed for nothing.",PAYMENT_BILLING
+HOLD029,8057393638,2026-06-27 04:36:00,Retail Shop,STOP DEDUCTING MY AIRTIME. N2000 vanished today again on 08075445877.,PAYMENT_BILLING
+HOLD030,8071699854,2026-07-01 03:45:00,USSD,My new SIM 09052475107 is not registering on the network after activation.,SIM_ACTIVATION
+HOLD031,8074279788,2026-07-04 07:43:00,Social Media,"I want a refund of N1500, the 6GB weekly bundle did not work at all.",REFUNDS
+HOLD032,7057416089,2026-06-09 00:09:00,Social Media,Abeg how person go take transfer data give another Glo line?,GENERAL
+HOLD033,8071043006,2026-06-21 04:20:00,Social Media,"I was double-charged N500 for the Glo Yakata offer, I need a refund.",REFUNDS
+HOLD034,8152816850,2026-06-26 04:49:00,Email,"THREE DAYS NOW no network in my area Ikeja, how are we supposed to work?",NETWORK
+HOLD035,8156046618,2026-06-09 05:24:00,Social Media,The ussd code charged me N500 but the 12GB monthly plan did not activate.,PAYMENT_BILLING
+HOLD036,8154479627,2026-06-26 01:58:00,USSD,"Data is extremely slow on 08076401658, cannot even open WhatsApp in Surulere.",NETWORK
+HOLD037,7056959440,2026-06-11 02:43:00,Call Center,"Data is extremely slow on 08070974395, cannot even open WhatsApp in Yaba.",NETWORK
+HOLD038,9056752545,2026-06-13 07:04:00,Call Center,"Calls are not connecting, it says 'network busy' every time I dial.",NETWORK
+HOLD039,8119190158,2026-07-04 04:10:00,USSD,I want to know the difference between 12GB monthly plan and the normal plan.,GENERAL
+HOLD040,8055336452,2026-06-16 03:04:00,Retail Shop,How do I check my data balance?,GENERAL
+HOLD041,7054101666,2026-06-20 01:57:00,Call Center,STOP DEDUCTING MY AIRTIME. N500 vanished today again on 08112176591.,PAYMENT_BILLING
+HOLD042,8110033092,2026-06-30 06:30:00,Call Center,"My SIM got blocked after I lost my phone, I did replacement in Ikeja but the new one is not connecting.",SIM_ACTIVATION

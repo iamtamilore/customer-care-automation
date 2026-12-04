@@ -1,0 +1,189 @@
+{
+  "selected_threshold": 0.4,
+  "target_auto_routed_accuracy": 0.98,
+  "target_met": true,
+  "shipped_threshold": 0.4,
+  "curve": [
+    {
+      "threshold": 0.05,
+      "coverage": 1.0,
+      "auto_routed_accuracy": 0.9523809523809523,
+      "auto_routed": 42,
+      "escalated": 0,
+      "errors_on_auto_routed": 2
+    },
+    {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "auto_routed_accuracy": 0.9523809523809523,
+      "auto_routed": 42,
+      "escalated": 0,
+      "errors_on_auto_routed": 2
+    },
+    {
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "auto_routed_accuracy": 0.9523809523809523,
+      "auto_routed": 42,
+      "escalated": 0,
+      "errors_on_auto_routed": 2
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "auto_routed_accuracy": 0.9523809523809523,
+      "auto_routed": 42,
+      "escalated": 0,
+      "errors_on_auto_routed": 2
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 1.0,
+      "auto_routed_accuracy": 0.9523809523809523,
+      "auto_routed": 42,
+      "escalated": 0,
+      "errors_on_auto_routed": 2
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.9285714285714286,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 39,
+      "escalated": 3,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 0.9047619047619048,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 38,
+      "escalated": 4,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.8333333333333334,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 35,
+      "escalated": 7,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.6904761904761905,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 29,
+      "escalated": 13,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.6666666666666666,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 28,
+      "escalated": 14,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.5476190476190477,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 23,
+      "escalated": 19,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.47619047619047616,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 20,
+      "escalated": 22,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.23809523809523808,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 10,
+      "escalated": 32,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.11904761904761904,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 5,
+      "escalated": 37,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.047619047619047616,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 2,
+      "escalated": 40,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.047619047619047616,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 2,
+      "escalated": 40,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.023809523809523808,
+      "auto_routed_accuracy": 1.0,
+      "auto_routed": 1,
+      "escalated": 41,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "auto_routed_accuracy": NaN,
+      "auto_routed": 0,
+      "escalated": 42,
+      "errors_on_auto_routed": 0
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.0,
+      "auto_routed_accuracy": NaN,
+      "auto_routed": 0,
+      "escalated": 42,
+      "errors_on_auto_routed": 0
+    }
+  ],
+  "calibration": [
+    {
+      "category": "GENERAL",
+      "mean_stated_confidence": 0.540190209082292,
+      "actual_accuracy": 1.0
+    },
+    {
+      "category": "NETWORK",
+      "mean_stated_confidence": 0.5058787793520504,
+      "actual_accuracy": 1.0
+    },
+    {
+      "category": "PAYMENT_BILLING",
+      "mean_stated_confidence": 0.544034512861961,
+      "actual_accuracy": 0.875
+    },
+    {
+      "category": "REFUNDS",
+      "mean_stated_confidence": 0.5548400675067138,
+      "actual_accuracy": 0.8888888888888888
+    },
+    {
+      "category": "SIM_ACTIVATION",
+      "mean_stated_confidence": 0.6152669299377744,
+      "actual_accuracy": 1.0
+    }
+  ],
+  "brier_score": 0.20028883358124677,
+  "expected_calibration_error": 0.40055442222582527
+}

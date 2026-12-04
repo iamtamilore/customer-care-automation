@@ -21,8 +21,14 @@ TICKET_TEXT = 'ticket_text'
 CATEGORY = 'category'
 #columns we expect to exist in the training csv
 REQUIRED_TICKET_COLUMNS = [TICKET_TEXT, CATEGORY]
-#my 'i'm not sure, ask a human' line; below this the ticket gets flagged
-CONF_THRESHOLD = 0.55
+#my 'i'm not sure, ask a human' line; below this the ticket gets flagged.
+#This was 0.55, picked by feel. It is now 0.40, selected by 5-fold
+#cross-validation on the training split against a stated business rule
+#("when the bot routes on its own, it must be right at least 98% of the
+#time"). See evaluate.py, which reproduces the selection.
+CONF_THRESHOLD = 0.40
+#the accuracy the auto-routed share must reach for a threshold to be accepted
+TARGET_AUTO_ROUTED_ACCURACY = 0.98
 #where the joblib artifacts live
 VECTORIZER_PATH = 'artifacts/vectorizer.joblib'
 MODEL_PATH = 'artifacts/model_nb.joblib'
@@ -36,6 +42,13 @@ ROUTING = {
     "REFUNDS":         "Finance / Refunds",
     "GENERAL":         "Tier-1 Desk",
 }
+
+#the human-in-the-loop loop
+#append-only log of reviewer corrections to the bot's routing decisions
+FEEDBACK_PATH = 'outputs/feedback_corrections.csv'
+#drift monitoring
+DRIFT_REPORT_PATH = 'outputs/drift_report.json'
+
 
 #RPA report bot
 #columns every customer record must have (Customer-domain data dictionary)
