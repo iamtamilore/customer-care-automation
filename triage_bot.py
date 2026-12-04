@@ -175,7 +175,9 @@ def predict_and_route(df_new, X_new):
     #map the predicted category to the backend team
     df_new['routed_team'] = df_new['predicted_category'].map(ROUTING)
 
-    #below my 0.55 line, the bot is not sure enough; let a human check
+    #below the confidence line, the bot is not sure enough; let a human check.
+    #The line is 0.40, selected by cross-validation on the training split
+    #against a stated business rule. See evaluate.py.
     df_new['needs_human_review'] = df_new['confidence'] < CONF_THRESHOLD
     flagged = df_new['needs_human_review'].sum()
     print(f"routing complete: {flagged} tickets flagged for human review.")

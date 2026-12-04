@@ -1,0 +1,23 @@
+{
+  "input": "outputs/heldout_tickets.csv",
+  "output": "outputs/shadow_comparison.csv",
+  "tickets": 42,
+  "compared": 30,
+  "agreements": 25,
+  "agreement_rate": 0.8333333333333334,
+  "refused_identifiers": 12,
+  "unparseable": 0,
+  "call_failed": 0,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "job": "research",
+  "note": "The classifier's routing is the decision. The shadow model's answer is recorded beside it and changes nothing.",
+  "classifier_accuracy_all": 0.9523809523809523,
+  "classifier_scored": 42,
+  "shadow_accuracy": 0.8666666666666667,
+  "shadow_scored": 30,
+  "classifier_accuracy_comparable": 0.9666666666666667,
+  "comparable_tickets": 30,
+  "disagreements": 5,
+  "disagreements_classifier_right": 4,
+  "disagreements_shadow_right": 1
+}

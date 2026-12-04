@@ -1,0 +1,43 @@
+ticket_id,ticket_text,classifier_label,classifier_confidence,classifier_needs_human,shadow_label,shadow_status,shadow_identifiers,agreement,shadow_raw
+HOLD001,The Glo Yakata offer was cancelled but my N1500 has not been refunded.,REFUNDS,0.738,False,REFUNDS,agreed,,True,REFUNDS
+HOLD002,"REFUND MY N5000 NOW, this is the third time I am writing about this.",REFUNDS,0.3797,True,REFUNDS,agreed,,True,REFUNDS
+HOLD003,"My SIM got blocked after I lost my phone, I did replacement in Ibadan but the new one is not connecting.",SIM_ACTIVATION,0.3976,True,SIM_ACTIVATION,agreed,,True,SIM_ACTIVATION
+HOLD004,"Every morning una dey remove small small money from my line 08076423536, wetin be that?",PAYMENT_BILLING,0.6212,False,,refused_identifiers,"phone,national_id",,
+HOLD005,I want to know the difference between N1000 airtime top-up and the normal plan.,GENERAL,0.3434,True,PAYMENT_BILLING,disagreed,,False,PAYMENT_BILLING
+HOLD006,How do I check my data balance?,GENERAL,0.6823,False,GENERAL,agreed,,True,GENERAL
+HOLD007,I subscribed to the 6GB weekly bundle but it charged me N2000 twice.,PAYMENT_BILLING,0.3637,True,PAYMENT_BILLING,agreed,,True,PAYMENT_BILLING
+HOLD008,"Recharged N5000 through my bank app, money left my account but no airtime on 08074546156.",PAYMENT_BILLING,0.6092,False,,refused_identifiers,"phone,national_id",,
+HOLD009,Please I have a complaint about my account.,GENERAL,0.5386,False,GENERAL,agreed,,True,GENERAL
+HOLD010,"How do I link my NIN to this line, is there a code for it?",GENERAL,0.6406,False,SIM_ACTIVATION,disagreed,,False,SIM_ACTIVATION
+HOLD011,The agent for Lekki do the swap but my number never port enter the new SIM.,SIM_ACTIVATION,0.8501,False,SIM_ACTIVATION,agreed,,True,SIM_ACTIVATION
+HOLD012,"I have full bars but no internet, this started after the N1000 airtime top-up subscription.",NETWORK,0.4226,False,NETWORK,agreed,,True,NETWORK
+HOLD013,"Welcome SMS never came after I inserted the new SIM, is my line 08074013990 activated?",SIM_ACTIVATION,0.6069,False,,refused_identifiers,"phone,national_id",,
+HOLD014,"Customer care promised a reversal of N2000 on 07057756185 last Friday, nothing yet.",REFUNDS,0.5317,False,,refused_identifiers,"phone,national_id",,
+HOLD015,"SIM not showing Glo network since I inserted it, tried restarting, still nothing.",SIM_ACTIVATION,0.6001,False,NETWORK,disagreed,,False,NETWORK
+HOLD016,"PLEASE ACTIVATE MY SIM, I have registered it TWICE already and nothing.",SIM_ACTIVATION,0.8187,False,SIM_ACTIVATION,agreed,,True,SIM_ACTIVATION
+HOLD017,Please I have a complaint about my account.,GENERAL,0.5386,False,GENERAL,agreed,,True,GENERAL
+HOLD018,"My phone shows E instead of 4G in Ajah, browsing is impossible.",NETWORK,0.6108,False,NETWORK,agreed,,True,NETWORK
+HOLD019,"Debited N1000 twice for one subscription, kindly return one.",REFUNDS,0.2939,True,REFUNDS,agreed,,True,REFUNDS
+HOLD020,"Good afternoon, how can I stop these promo messages you send me every day?",GENERAL,0.4903,False,GENERAL,agreed,,True,GENERAL
+HOLD021,"I have full bars but no internet, this started after the Special Data bundle subscription.",NETWORK,0.4168,False,NETWORK,agreed,,True,NETWORK
+HOLD022,"Abeg I bought this SIM for Ikeja since last week, e never activate till now.",SIM_ACTIVATION,0.5592,False,SIM_ACTIVATION,agreed,,True,SIM_ACTIVATION
+HOLD023,"Network has been down in Yaba for hours, nobody can call me.",NETWORK,0.4498,False,NETWORK,agreed,,True,NETWORK
+HOLD024,"Send back my N5000, the data bundle never entered my line 08074937597.",PAYMENT_BILLING,0.2869,True,,refused_identifiers,"phone,national_id",,
+HOLD025,"It has been two weeks since I reported the failed recharge, where is my N1500 refund?",REFUNDS,0.7114,False,REFUNDS,agreed,,True,REFUNDS
+HOLD026,The failed transaction of N1500 should be reversed to my main balance please.,REFUNDS,0.6461,False,REFUNDS,agreed,,True,REFUNDS
+HOLD027,"Wrong deduction on my line 08111142626, N1500 was removed for nothing.",PAYMENT_BILLING,0.6321,False,,refused_identifiers,"phone,national_id",,
+HOLD028,"Wrong deduction on my line 08077056856, N1000 was removed for nothing.",PAYMENT_BILLING,0.6659,False,,refused_identifiers,"phone,national_id",,
+HOLD029,STOP DEDUCTING MY AIRTIME. N2000 vanished today again on 08075445877.,PAYMENT_BILLING,0.6073,False,,refused_identifiers,"phone,national_id",,
+HOLD030,My new SIM 09052475107 is not registering on the network after activation.,SIM_ACTIVATION,0.6863,False,,refused_identifiers,"phone,national_id",,
+HOLD031,"I want a refund of N1500, the 6GB weekly bundle did not work at all.",REFUNDS,0.6713,False,REFUNDS,agreed,,True,REFUNDS
+HOLD032,Abeg how person go take transfer data give another Glo line?,GENERAL,0.5249,False,SIM_ACTIVATION,disagreed,,False,SIM_ACTIVATION
+HOLD033,"I was double-charged N500 for the Glo Yakata offer, I need a refund.",REFUNDS,0.7282,False,REFUNDS,agreed,,True,REFUNDS
+HOLD034,"THREE DAYS NOW no network in my area Ikeja, how are we supposed to work?",NETWORK,0.4402,False,NETWORK,agreed,,True,NETWORK
+HOLD035,The ussd code charged me N500 but the 12GB monthly plan did not activate.,REFUNDS,0.2932,True,PAYMENT_BILLING,disagreed,,False,PAYMENT_BILLING
+HOLD036,"Data is extremely slow on 08076401658, cannot even open WhatsApp in Surulere.",NETWORK,0.5618,False,,refused_identifiers,"phone,national_id",,
+HOLD037,"Data is extremely slow on 08070974395, cannot even open WhatsApp in Yaba.",NETWORK,0.606,False,,refused_identifiers,"phone,national_id",,
+HOLD038,"Calls are not connecting, it says 'network busy' every time I dial.",NETWORK,0.5391,False,NETWORK,agreed,,True,NETWORK
+HOLD039,I want to know the difference between 12GB monthly plan and the normal plan.,GENERAL,0.4208,False,GENERAL,agreed,,True,GENERAL
+HOLD040,How do I check my data balance?,GENERAL,0.6823,False,GENERAL,agreed,,True,GENERAL
+HOLD041,STOP DEDUCTING MY AIRTIME. N500 vanished today again on 08112176591.,PAYMENT_BILLING,0.5659,False,,refused_identifiers,"phone,national_id",,
+HOLD042,"My SIM got blocked after I lost my phone, I did replacement in Ikeja but the new one is not connecting.",SIM_ACTIVATION,0.4032,False,SIM_ACTIVATION,agreed,,True,SIM_ACTIVATION

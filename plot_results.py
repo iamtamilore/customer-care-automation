@@ -5,7 +5,7 @@ figures saved to diagrams/:
   fig1_classification_report.png   precision / recall / F1 per category (AI bot)
   fig2_confusion_matrix.png        where the model gets confused (billing vs refund)
   fig3_rpa_validation.png          115 pass vs 5 fail, broken by rule
-  fig4_confidence_scores.png       confidence for every routed ticket + the 0.55 threshold
+  fig4_confidence_scores.png       confidence for every routed ticket + the threshold
 
 run:  python3 plot_results.py
 """
